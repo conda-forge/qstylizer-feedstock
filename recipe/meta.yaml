@@ -1,5 +1,5 @@
 {% set name = "qstylizer" %}
-{% set version = "0.2.5" %}
+{% set version = "0.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/blambright/{{ name }}/archive/refs/tags/{{ version }}.tar.gz
-  sha256: d3990419b2b3a283ef2fc61478d98391de0a2a2c388b71e9fa0c080fdc99e559
+  sha256: 62657158553ad3f8dadf0f756401c6ade29ccb9dae12053ab668f2662974c30e
 
 build:
   noarch: python
