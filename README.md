@@ -7,15 +7,14 @@ Home: https://github.com/blambright/qstylizer
 
 Package license: MIT
 
-Summary: Qt stylesheet generation utility for PyQt/PySide 
+Summary: Qt stylesheet generation utility for PyQt/PySide
 
 Development: https://github.com/blambright/qstylizer
 
-Documentation: http://qstylizer.readthedocs.io
+Documentation: http://qstylizer.readthedocs.io/
 
 qstylizer is a python package designed to help with the construction of
 PyQt/PySide stylesheets.
-
 
 Current build status
 ====================
